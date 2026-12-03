@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: PyPDFForm
-  version: "6.4.0"
+  version: "7.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/chinapandaman/PyPDFForm/archive/v${{ version }}.tar.gz
-  sha256: bd2b64f154a2152e1350b3c26c88fe02c83b7cc153c709f5eafe87f5611ea228
+  sha256: bb344d87e905824b4bf692a14bcfa0124515961ea91c100deaa8f7f7bc7f4c48
 
 build:
   number: 0
